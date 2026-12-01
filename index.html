@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ali Tariq — Cloud & Distributed Systems Researcher</title>
+<meta name="description" content="Systems researcher and AWS engineer working on serverless, distributed ML, and Spark performance. 195+ citations, 3 U.S. patents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--page-ink:#15202B;--page-accent:#0E6B68;--page-accent-tint:#E6F1F0;--page-muted:#5B6670;--page-rule:#E3E6E8;--page-bg:#FFFFFF;
+--page-sans:'IBM Plex Sans',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;--page-mono:'IBM Plex Mono',Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page-bg);color:var(--page-ink);font-family:var(--page-sans);font-size:16px;line-height:1.6}
+a{color:var(--page-accent);text-decoration:none}a:hover{text-decoration:underline}
+nav{border-bottom:1px solid var(--page-rule);position:sticky;top:0;background:var(--page-bg);z-index:5}
+nav .in{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+nav .name{font-weight:600;margin-right:auto}
+nav a.l{color:var(--page-muted);font-size:14px}
+.wrap{max-width:1080px;margin:0 auto;padding:48px 24px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px}
+aside{position:sticky;top:80px;align-self:start}
+.photo{width:160px;height:160px;border-radius:4px;background:var(--page-accent-tint);display:flex;align-items:center;justify-content:center;color:var(--page-accent);font-family:var(--page-mono);font-size:13px}
+aside h1{font-size:26px;line-height:1.2;margin:20px 0 4px;font-weight:600}
+aside .role{color:var(--page-muted);font-size:14px;margin:0 0 16px}
+aside ul{list-style:none;padding:0;margin:0;font-size:14px}aside li{padding:4px 0;border-top:1px solid var(--page-rule)}
+main{min-width:0}
+.lede{font-size:clamp(22px,3vw,30px);line-height:1.35;font-weight:500;margin:0 0 24px;letter-spacing:-.01em}
+.lede b{color:var(--page-accent);font-weight:600}
+h2{font-size:20px;margin:56px 0 16px;padding-top:12px;border-top:2px solid var(--page-ink)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-top:1px solid var(--page-rule);border-bottom:1px solid var(--page-rule);margin:28px 0}
+.stats div{padding:16px 16px 16px 0;min-width:0}
+.stats .n{font-family:var(--page-mono);font-size:30px;font-weight:500;color:var(--page-accent);display:block}
+.stats .t{font-size:13px;color:var(--page-muted)}
+.pub{padding:16px 0;border-bottom:1px solid var(--page-rule);display:grid;grid-template-columns:90px minmax(0,1fr);gap:16px}
+.venue{font-family:var(--page-mono);font-size:13px;color:var(--page-accent);font-weight:500}
+.pub .ti{font-weight:600}.pub .au{font-size:14px;color:var(--page-muted)}
+.pub .me{color:var(--page-ink);font-weight:600}
+.pub .note{font-size:14px;margin-top:4px}
+.btns{margin-top:6px;display:flex;gap:8px;flex-wrap:wrap}
+.btns a{font-family:var(--page-mono);font-size:12px;border:1px solid var(--page-rule);padding:2px 8px;border-radius:3px}
+.cite{font-family:var(--page-mono);font-size:12px;background:var(--page-accent-tint);color:var(--page-accent);padding:2px 6px;border-radius:3px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+.tbl{overflow-x:auto}
+th{text-align:left;font-weight:500;color:var(--page-muted);border-bottom:1px solid var(--page-ink);padding:8px 10px 8px 0}
+td{border-bottom:1px solid var(--page-rule);padding:10px 10px 10px 0;vertical-align:top}
+td.m{font-family:var(--page-mono);font-size:13px;white-space:nowrap}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--page-rule)}
+.row .d{font-family:var(--page-mono);font-size:13px;color:var(--page-muted)}
+.row b{font-weight:600}.row p{margin:2px 0 0;font-size:14px;color:var(--page-muted)}
+.todo{border:1px dashed var(--page-accent);color:var(--page-accent);padding:10px 14px;font-size:14px;border-radius:3px}
+footer{max-width:1080px;margin:0 auto;padding:32px 24px;color:var(--page-muted);font-size:13px;border-top:1px solid var(--page-rule)}
+@media (max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:24px}aside{position:static}.pub,.row{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style></head>
+<body>
+<nav><div class="in"><span class="name">Ali Tariq</span>
+<a class="l" href="#research">Research</a><a class="l" href="#pubs">Publications</a><a class="l" href="#patents">Patents</a><a class="l" href="#exp">Experience</a><a class="l" href="#service">Talks</a><a class="l" href="Tariq_CV.pdf">CV</a></div></nav>
+
+<div class="wrap">
+<aside>
+  <img class="photo" src="photo.jpg" alt="Ali Tariq" style="object-fit:cover" onerror="this.outerHTML='<div class=&quot;photo&quot;>[ photo ]</div>'">
+  <h1>Ali Tariq, Ph.D.</h1>
+  <p class="role">Software Development Engineer<br>Amazon EMR · Apache Spark<br>Mountain View, CA</p>
+  <ul>
+    <li><a href="https://scholar.google.com/citations?user=xQ4shngAAAAJ&hl=en">Google Scholar</a></li>
+    <li><a href="https://github.com/ali-raza-tariq">GitHub</a></li>
+    <li><a href="https://linkedin.com/in/ali-r-tariq">LinkedIn</a></li>
+    <li><a href="https://orcid.org/0009-0006-8057-235X">ORCID</a></li>
+        <li><span id="em">ali19tariq [at] gmail [dot] com</span></li>
+  </ul>
+</aside>
+
+<main>
+  <h2 style="margin-top:0">About</h2>
+  <p>I am a Software Development Engineer at Amazon EMR, where I work on native execution for Apache Spark, including the Gluten/Velox offload work.</p>
+  <p>I received my Ph.D. in Computer Science from the University of Colorado Boulder in 2024, advised by Dr. Eric Rozner. My research focused on quality-of-service and performance for cloud workloads, including serverless computing, distributed machine-learning training, and network congestion control. During my Ph.D., I also spent five years doing research with Hewlett Packard Labs.</p>
+  <p>My work has appeared at ACM SoCC, ACM CHI, IEEE/IFIP NOMS, and the Workshop on Serverless Computing. It has been cited more than <span data-cite="total">195</span> times and has led to three issued U.S. patents.</p>
+
+  <h2>Highlights</h2>
+  <ul style="padding-left:20px;margin:0;font-size:15px">
+    <li><b>Sequoia</b> (SoCC '20): one of the first QoS frameworks for serverless computing, with up to 25× faster run time; cited <span data-cite="sequoia">158</span> times</li>
+    <li><b>Containerized ML training</b> (NOMS '24): up to 129% faster distributed training, done with HP Labs</li>
+    <li><b>3 issued U.S. patents</b> (1 pending), cited 26 times by later patents from Apple, Intel, IBM and others</li>
+    <li><b>Clive Baillie Memorial Fellowship</b>, ACM SoCC 2020</li>
+  </ul>
+
+  <h2>News</h2>
+  <div class="row"><span class="d">Aug 2025</span><div><p style="color:var(--page-ink);margin:0">Joined Amazon EMR (Spark) as a Software Development Engineer.</p></div></div>
+  <div class="row"><span class="d">Oct 2024</span><div><p style="color:var(--page-ink);margin:0">U.S. Patent 12,132,668 issued.</p></div></div>
+  <div class="row"><span class="d">Jul 2024</span><div><p style="color:var(--page-ink);margin:0">Defended my Ph.D. thesis at CU Boulder.</p></div></div>
+  <div class="row"><span class="d">May 2024</span><div><p style="color:var(--page-ink);margin:0">Presented <i>Accelerating Containerized ML Workloads</i> at IEEE/IFIP NOMS in Seoul.</p></div></div>
+
+  <h2 id="research">What I work on</h2>
+  <div class="row"><span class="d">Serverless</span><div><b>Quality-of-service for function chains</b><p>Scheduling and concurrency control so serverless apps meet their latency targets.</p></div></div>
+  <div class="row"><span class="d">ML systems</span><div><b>Network-aware distributed training</b><p>Placing and configuring containerized training jobs based on network conditions.</p></div></div>
+  <div class="row"><span class="d">Data engines</span><div><b>Native execution for Spark</b><p>Moving Spark query execution off the JVM onto native engines for faster queries and lower compute cost. This includes the Gluten/Velox offload work.</p></div></div>
+  <div class="row"><span class="d">Networking</span><div><b>Congestion control for L4S</b><p>Removing multi-bottleneck bias, with up to 50% higher throughput. Includes P4 and SmartNIC primitives.</p></div></div>
+
+  <h2 id="pubs">Peer-reviewed publications</h2>
+  <div class="pub"><span class="venue">NOMS '24</span><div><div class="ti">Accelerating Containerized Machine Learning Workloads</div>
+    <div class="au"><span class="me">Ali Tariq*</span>, Lianjie Cao, Faraz Ahmed, Eric Rozner, Puneet Sharma · IEEE/IFIP NOMS, Seoul</div>
+    <div class="note">Up to 129% faster training in virtualized clouds. Basis for issued U.S. patents.</div>
+    <div class="btns"><a href="https://ieeexplore.ieee.org/document/10575188">IEEE Xplore</a></div></div></div>
+  <div class="pub"><span class="venue">SoCC '20</span><div><div class="ti">Sequoia: Enabling Quality-of-Service in Serverless Computing <span class="cite"><span data-cite="sequoia">158</span> citations</span></div>
+    <div class="au"><span class="me">Ali Tariq*</span>, Austin Pahl, Sharat Nimmagadda, Eric Rozner, Siddharth Lanka · ACM Symposium on Cloud Computing</div>
+    <div class="note">Cuts queuing time by up to 6.4× and improves run-time performance by up to 25× for serverless function chains.</div>
+    <div class="btns"><a href="https://dl.acm.org/doi/10.1145/3419111.3421306">ACM DL</a><a href="https://par.nsf.gov/servlets/purl/10201218">PDF</a><a href="https://github.com/CU-BISON-LAB/sequoia">Code</a></div></div></div>
+  <div class="pub"><span class="venue">CHI '20</span><div><div class="ti">MissIt: Using Missed Calls for Free, Extremely Low Bit-Rate Communication in Developing Regions</div>
+    <div class="au">Fahad R. Dogar, Ihsan Ayyub Qazi, <span class="me">Ali Raza Tariq</span>, Ghulam Murtaza, Abeer Ahmad, Nathan Stocking · ACM CHI</div>
+    <div class="btns"><a href="https://dl.acm.org/doi/10.1145/3313831.3376259">ACM DL</a><a href="https://dl.acm.org/doi/fullHtml/10.1145/3313831.3376259">Full text</a></div></div></div>
+  <div class="pub"><span class="venue">WoSC '20</span><div><div class="ti">Proactive Serverless Function Resource Management</div>
+    <div class="au">Erika Hunhoff, Shazal Irshad, Vijay Thurimella, <span class="me">Ali Tariq</span>, Eric Rozner · 6th Intl. Workshop on Serverless Computing</div>
+    <div class="btns"><a href="https://dl.acm.org/doi/10.1145/3429880.3430102">ACM DL</a><a href="https://arxiv.org/abs/2010.04312">arXiv</a></div></div></div>
+  <p style="font-size:13px;color:var(--page-muted)">* presenter · Ph.D. thesis: <a href="https://core.ac.uk/download/635937649.pdf">Ensuring Quality-of-Service in Emerging Workloads</a>, CU Boulder, 2024</p>
+
+  <h2 id="patents">Patents cited by Apple, Intel, IBM and Samsung</h2>
+  <div class="tbl"><table>
+    <tr><th>Number</th><th>Title</th><th>Issued</th></tr>
+    <tr><td class="m"><a href="https://patents.google.com/patent/US11665106B2/en">US 11,665,106</a></td><td>Network-Aware Resource Allocation</td><td class="m">May 2023</td></tr>
+    <tr><td class="m"><a href="https://patents.google.com/patent/US12132668B2/en">US 12,132,668</a></td><td>Network-Aware Resource Allocation (continuation)</td><td class="m">Oct 2024</td></tr>
+    <tr><td class="m"><a href="https://patents.google.com/patent/US12001511B2/en">US 12,001,511</a></td><td>Resource Configuration Optimization for ML Workloads</td><td class="m">Jun 2024</td></tr>
+    <tr><td class="m"><a href="https://patents.google.com/patent/US20240289421A1/en">US 18/654,953</a></td><td>Resource Configuration Optimization for ML Workloads (continuation)</td><td class="m">Pending</td></tr>
+  </table></div>
+  <p style="font-size:13px;color:var(--page-muted)">Assignee: Hewlett Packard Enterprise. Cited 26 times by later patents (Google Patents, Nov 2026).</p>
+
+  <h2 id="exp">Experience</h2>
+  <div class="row"><span class="d">2025 – now</span><div><b>Amazon EMR (Spark), AWS</b><p>Software Development Engineer. Native Spark execution and runtime performance, including Gluten/Velox offload.</p></div></div>
+  <div class="row"><span class="d">2024 – 2025</span><div><b>Stateless Inc.</b><p>Software Engineer (DevOps). Built AI Fabric, a multi-cloud AI platform on AWS and GCP.</p></div></div>
+  <div class="row"><span class="d">2019 – 2024</span><div><b>Hewlett Packard Labs</b><p>Research Intern for five years: full-time each summer, part-time during the academic year.</p><p>2022–23: Built a modified TCP that removes multi-bottleneck bias for traditional and L4S traffic, improving throughput by up to 50%.</p><p>2021: Built a low-overhead networking primitive for multi-tenant QoS using P4 and SmartNICs.</p><p>2020: Optimized federated learning for edge and cloud deployments.</p><p>2019: Accelerated distributed ML training on Kubernetes, which led to the NOMS '24 paper and two patent families.</p></div></div>
+  <div class="row"><span class="d">2018 – 2024</span><div><b>BISON Lab, CU Boulder</b><p>Graduate Research Assistant. Built Sequoia and co-developed freshen.</p></div></div>
+  <div class="row"><span class="d">2015</span><div><b>Network &amp; Systems Group, LUMS</b><p>Research Intern. Worked on incast congestion control for data center networks.</p></div></div>
+
+  <h2 id="service">Talks</h2>
+  <div class="row"><span class="d">May 2024</span><div><b>Talk — IEEE/IFIP NOMS, Seoul</b><p>Accelerating Containerized ML Workloads (in person)</p></div></div>
+  <div class="row"><span class="d">Oct 2020</span><div><b>Talk — ACM SoCC</b><p>Sequoia: Enabling QoS in Serverless Computing (virtual)</p></div></div>
+
+  <h2>Awards</h2>
+  <div class="row"><span class="d">2020</span><div><b>Clive Baillie Memorial Fellowship</b><p>ACM SoCC</p></div></div>
+  <div class="row"><span class="d">2024 · 2019</span><div><b>Travel grants</b><p>IFIP (NOMS '24), ACM SOSR '19</p></div></div>
+  <div class="row"><span class="d">2018</span><div><b>Fellowships, CU Boulder CS</b><p>Early Career Professional Development; Departmental Fellowship</p></div></div>
+
+  <h2>Education</h2>
+  <div class="row"><span class="d">2024</span><div><b>Ph.D., Computer Science</b><p>University of Colorado Boulder. Advisor: Dr. Eric Rozner</p></div></div>
+  <div class="row"><span class="d">2023</span><div><b>M.S., Computer Science</b><p>University of Colorado Boulder · GPA 3.91</p></div></div>
+  <div class="row"><span class="d">2017</span><div><b>B.S., Computer Science (Minor in Math)</b><p>LUMS · Dean's Honor List</p></div></div>
+</main>
+</div>
+<footer>© 2026 Ali Tariq · Last updated <span data-updated>Nov 2026</span></footer>
+<script>(function(){var u="ali19tariq",h="gmail"+"."+"com",a=u+"@"+h,e=document.getElementById("em");if(e){e.innerHTML='<a href="mai'+'lto:'+a+'">'+a+'</a>';}})();</script>
+</body></html>
