@@ -1,0 +1,28 @@
+name: Update citation counts
+
+on:
+  schedule:
+    - cron: "0 14 * * 1"   # every Monday, 14:00 UTC (6-7 AM Pacific)
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/update_citations.py
+        env:
+          OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then echo "Nothing to commit"; exit 0; fi
+          git config user.name "citation-bot"
+          git config user.email "actions@github.com"
+          git commit -am "Update citation counts"
+          git push
